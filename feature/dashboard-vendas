@@ -11,3 +11,26 @@ Analisar vendas, faturamento e desempenho comercial.
 - DAX
 - Excel
 - SQL
+
+Indicadores (KPIs)
+
+- Faturamento total
+- Quantidade de vendas
+- Ticket médio
+- Crescimento mensal (%)
+- Meta versus realizado
+- Desempenho por vendedor
+- Faturamento por produto
+
+Etapas do projeto
+
+1. Coleta e preparação dos dados.
+2. Tratamento utilizando Power Query.
+3. Modelagem dos dados.
+4. Desenvolvimento das medidas DAX.
+5. Construção do dashboard.
+6. Análise dos resultados e insights.
+
+Resultados esperados
+
+Desenvolver um dashboard interativo para apoiar a tomada de decisão, identificar tendências comerciais e acompanhar o desempenho de vendas e faturamento.
