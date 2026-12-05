@@ -83,7 +83,7 @@ Desenvolver soluções orientadas por dados, unir inteligência de negócios e t
 ⭐ Obrigada por visitar meu laboratório de tecnologia!
 
 
-## Projeto 01 - Dashboard de Vendas
+## Atualização do projeto - Dashboard de Vendas
 
 Projeto de Business Intelligence desenvolvido com Power BI.
 
